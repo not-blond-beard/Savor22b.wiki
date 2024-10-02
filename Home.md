@@ -1,1 +1,1 @@
-Welcome to the Savor-22b wiki!
+Savor22b 위키에 오신걸 환영합니다!
